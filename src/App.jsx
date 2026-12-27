@@ -10,8 +10,6 @@ import {
   ChevronUp,
   Code2,
   Database,
-  Github,
-  Linkedin,
   Mail,
   Menu,
   Sparkles,
@@ -495,7 +493,7 @@ function ProjectCard({ project }) {
             aria-label={`Open ${project.title} GitHub placeholder`}
             title="Replace with your GitHub repository URL"
           >
-            <Github size={17} />
+            <Code2 size={17} />
             <ArrowUpRight size={13} />
           </a>
         </div>
@@ -571,10 +569,10 @@ function Contact() {
           </a>
           <div className="contact-socials">
             <a href={profile.linkedin} target="_blank" rel="noreferrer">
-              <Linkedin size={16} /> LinkedIn <ArrowUpRight size={13} />
+              <Code2 size={16} /> LinkedIn <ArrowUpRight size={13} />
             </a>
             <a href={profile.github} target="_blank" rel="noreferrer">
-              <Github size={16} /> GitHub <ArrowUpRight size={13} />
+              <Code2 size={16} /> GitHub <ArrowUpRight size={13} />
             </a>
           </div>
         </div>
@@ -620,10 +618,7 @@ function Footer() {
       <span className="footer-credit">DESIGNED &amp; BUILT BY PARVATHI SURESH</span>
       <div className="footer-right">
         <a href={profile.linkedin} target="_blank" rel="noreferrer" aria-label="LinkedIn">
-          <Linkedin size={16} />
-        </a>
-        <a href={profile.github} target="_blank" rel="noreferrer" aria-label="GitHub">
-          <Github size={16} />
+          <Code2 size={16} />
         </a>
         <a href={`mailto:${profile.email}`} aria-label="Email"><Mail size={16} /></a>
         <a className="back-top" href="#home" aria-label="Back to top"><ChevronUp size={17} /></a>
